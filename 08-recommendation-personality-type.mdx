@@ -1,0 +1,451 @@
+---
+Title: Quiz Builder Recommendation Personality Type <br/>
+Description: Learn how to set up Personality Type recommendations with answer mapping, Result Action, fallback result pages, and result-wise settings.
+---
+
+# Quiz Builder Recommendation Personality Type
+
+## Overview
+
+**Personality Type** recommendations group users into predefined types based on their answers, then show a result page for the winning type.
+
+How it works:
+
+1. You create **personality results** (types).
+2. You assign one or more results to each answer (answers “vote” for types).
+3. Quizify picks the most selected type and shows that type’s result page and recommendations.
+
+From this page you can:
+
+- Configure recommendation settings and map supported questions
+- Customize **Result Action**
+- Build the **Fallback result** page (HTML, Rich Text, Hero Banner, and more)
+- Add results and configure each result’s settings
+
+Open it from:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit / Create Quiz → Recommendation → Personality Type**
+
+
+---
+
+## Navigation
+
+1. Go to **Shopify Admin → Apps → Quizify**.
+2. Open a quiz from **Home** or **My Quizzes** (click **Edit** or create a new quiz).
+3. In the Quiz Builder, click **Recommendation** in the left icon menu.
+4. Select **Personality Type**.
+
+Path example:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit → Recommendation → Personality Type**
+
+---
+
+
+
+## How to Use
+
+1. Open **Recommendation** and select **Personality Type**.
+2. Configure recommendation settings and map answers on supported questions.
+3. Customize **Result Action**.
+4. Set up the **Fallback result** page and its sections.
+5. Click **+ Add result** and configure each personality result’s settings.
+6. Preview, then click **Save**.
+
+---
+
+## Page Overview
+
+When **Personality Type** is selected, you will see:
+
+- **Builder list (left)** — Questions for answer mapping, **Result Action**, **Fallback result**, other results, and **Result page** sections
+- **Center preview** — Live preview of the selected result page
+- **Settings panel (right)** — Type, Result options, and settings for the selected result or question
+
+---
+
+## 1. Recommendation
+
+Configure personality-based recommendations and assign results to supported question types.
+
+### Type
+
+Choose what you want to recommend for each personality type. Only one can be selected:
+
+<table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>What you assign</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Product</strong></td>
+      <td>Recommend products</td>
+    </tr>
+    <tr>
+      <td><strong>Variants</strong></td>
+      <td>Recommend product variants</td>
+    </tr>
+    <tr>
+      <td><strong>Collection</strong></td>
+      <td>Recommend collections</td>
+    </tr>
+    <tr>
+      <td><strong>Tag</strong></td>
+      <td>Recommend by product tags</td>
+    </tr>
+  </tbody>
+</table>
+
+**Note:** The Type dropdown appears when **Result options** is set to **Quizify result page**.
+
+### Result options
+
+Choose where users go after completing the quiz:
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Quizify result page</strong></td>
+      <td>Shows the winning personality type on the Quizify result page with your configured outcomes and products</td>
+    </tr>
+    <tr>
+      <td><strong>Shopify page</strong></td>
+      <td>Sends users to a Shopify page or any external URL after quiz completion (set a Redirect URL per result)</td>
+    </tr>
+  </tbody>
+</table>
+
+### Additional display options
+
+These options appear when **Result options** is **Quizify result page**:
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Hide unavailable products</strong></td>
+      <td>Hide or show unavailable products and variants</td>
+    </tr>
+    <tr>
+      <td><strong>Show last result</strong></td>
+      <td>Shows the user’s previous result if they took the quiz before, or starts from the beginning</td>
+    </tr>
+    <tr>
+      <td><strong>Show randomise product order</strong></td>
+      <td>Randomly shuffles the recommended product order for each user</td>
+    </tr>
+  </tbody>
+</table>
+
+### Supported question types
+
+Personality mapping is available for:
+
+- **Single Choice**
+- **Multiple Choice**
+- **Feedback**
+- **Rating**
+
+### Answer mapping
+
+Assign one or more personality results to each answer option.
+
+1. Open a supported question in the left list.
+2. For each answer option, open **Select results…**
+3. Choose one or more personality results for that answer.
+4. Selected results appear as tags in the field.
+
+**Note:** Multiple personality results can be assigned to a single answer. Create results with **+ Add result** first if they are not listed yet.
+
+#### Feedback
+
+For Feedback questions, assign personality results to these ranges:
+
+- **Least Likely**
+- **Average**
+- **Most Likely**
+
+#### Rating
+
+For Rating questions, assign personality results to these groups:
+
+- **Unlikely**
+- **About as likely as not**
+- **Likely**
+
+---
+
+## 2. Result Action
+
+Customize actions on the result page (for example **Retake quiz**, **Cart**, and **Checkout**).
+
+### Section visibility
+
+1. Hover over **Result Action**.
+2. Click the **Eye** icon to hide or show the section.
+
+### Retake quiz
+
+Customize the **Retake quiz** label · Max **25** characters.
+
+### Cart
+
+- Enable or disable the **Cart button**
+- Customize the Cart button label · Max **25** characters
+
+### Checkout
+
+- Enable or disable the **Checkout button**
+- Customize the Checkout label · Max **25** characters
+
+### Style
+
+Result Action style matches **Thank You Page → Result Action**, including:
+
+- Background Color
+- Section Placement (Top / Bottom)
+- Sticky position (when Top)
+- Font Color, Font Size (8–50 px), Font Weight
+- Section Spacing (Top / Bottom · 0–100 px)
+- Link Type (Anchor / Button), Position (Left / Center / Right)
+- Button Style when Link Type is Button (Background, Border, Border Width 0–10 px, Corner Radius 0–50 px)
+
+For full style details, see the **Quiz Builder Recommendation Thank You Page** help article.
+
+---
+
+## 3. Fallback Result Page
+
+Configure the default result page shown when a user’s answers do not clearly match a configured personality type (or when no winning type can be determined).
+
+### Fallback result settings
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Result name</strong></td>
+      <td>Name for the fallback result · Max 50 characters</td>
+    </tr>
+    <tr>
+      <td><strong>Recommendation mapping</strong></td>
+      <td>Map Products, Variants, Collections, or Tags (or a Redirect URL if using Shopify page)</td>
+    </tr>
+  </tbody>
+</table>
+
+### Design settings
+
+- **Make section full width**
+- **Page width** (1000 px – 1600 px)
+
+**Tip:** Always map at least one recommendation on the fallback result so unmatched users still get a useful outcome.
+
+### Fallback result page sections
+
+Under **Fallback result**, build the page with sections such as:
+
+<table>
+  <thead>
+    <tr>
+      <th>Section</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Products</strong></td>
+      <td>Shows recommended products for the fallback outcome</td>
+    </tr>
+    <tr>
+      <td><strong>Discount</strong></td>
+      <td>Shows a coupon code users can copy</td>
+    </tr>
+    <tr>
+      <td><strong>HTML</strong></td>
+      <td>Adds custom HTML to the result page</td>
+    </tr>
+    <tr>
+      <td><strong>Rich Text</strong></td>
+      <td>Adds Heading, Text, and Button blocks</td>
+    </tr>
+    <tr>
+      <td><strong>Hero Banner</strong></td>
+      <td>Full-width banner with image and content blocks (max 3 blocks)</td>
+    </tr>
+    <tr>
+      <td><strong>Image with Text</strong></td>
+      <td>Image beside text and button blocks (max 4 blocks)</td>
+    </tr>
+    <tr>
+      <td><strong>Video</strong></td>
+      <td>Shopify-hosted or embedded video</td>
+    </tr>
+  </tbody>
+</table>
+
+Use **+ Add section** to add more sections. Hover a section to **Hide/Show**, **Delete**, or **Drag** to reorder.
+
+For full section and block settings, see the **Quiz Builder Recommendation Thank You Page** help article. For Products layout and style, see the **Quiz Builder Recommendation Normal** help article.
+
+
+---
+
+## 4. Add Result and Result-Wise Settings
+
+Create and manage personality results, then configure each result page.
+
+### Managing results
+
+In the left sidebar:
+
+<table>
+  <thead>
+    <tr>
+      <th>Control</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Result list</strong></td>
+      <td>Shows all created personality results · Click a result to view or edit its settings</td>
+    </tr>
+    <tr>
+      <td><strong>+ Add result</strong></td>
+      <td>Creates a new personality result</td>
+    </tr>
+  </tbody>
+</table>
+
+**Tip:** Create your personality results (for example “Minimalist,” “Bold,” “Classic”), then finish answer mapping if needed.
+
+**Hover** over any result to delete that Particular result also you can duplicate that particular result page.
+
+### Result settings
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Result name</strong></td>
+      <td>Name of the personality type · Max 50 characters</td>
+    </tr>
+  </tbody>
+</table>
+
+### Recommendation mapping
+
+Assign what users see when this personality type wins (Quizify result page):
+
+<table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>What to map</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Product</strong></td>
+      <td>Select products</td>
+    </tr>
+    <tr>
+      <td><strong>Variants</strong></td>
+      <td>Select variants</td>
+    </tr>
+    <tr>
+      <td><strong>Collection</strong></td>
+      <td>Select collections</td>
+    </tr>
+    <tr>
+      <td><strong>Tag</strong></td>
+      <td>Enter product tags</td>
+    </tr>
+  </tbody>
+</table>
+
+If **Result options** is **Shopify page**, set a **Redirect URL** for the result instead of product mapping.
+
+### Design (per result)
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Make section full width</strong></td>
+      <td>Enable or disable full-width layout</td>
+    </tr>
+    <tr>
+      <td><strong>Page width</strong></td>
+      <td>Content width · 1000 px – 1600 px</td>
+    </tr>
+  </tbody>
+</table>
+
+### Result page sections (per result)
+
+Each added personality result can use the same page sections as Fallback:
+
+- Products
+- Discount
+- HTML
+- Rich Text
+- Hero Banner
+- Image with Text
+- Video
+
+Customize each result’s page independently so different personality types can show different messaging and layouts.
+
+---
+
+## Step-by-Step Guide
+
+### Set up Personality Type recommendations
+
+1. Select **Recommendation → Personality Type**.
+2. Set **Result options** and **Type**.
+3. Map answers on supported questions with **Select results…** (add results first if needed).
+4. Customize **Result Action**.
+5. Configure **Fallback result** mapping and page sections.
+6. Click **+ Add result**, name each type, and map products.
+7. Edit each result’s page sections as needed.
+8. Preview paths for each personality type, then **Save**.
+
+---
+
+## Notes
+
+- Always click **Save** after editing Personality Type recommendations.
+- One answer can map to multiple personality results (shown as tags).
+- Additional display options appear for **Quizify result page**.

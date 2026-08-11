@@ -1,0 +1,748 @@
+---
+Title: Quiz Builder Integration <br/>
+Description: Learn how to connect marketing, review, analytics, automation, and Shopify integrations in the Quiz Builder, and see what data each app receives from quiz submissions.
+---
+
+# Quiz Builder Integration
+
+## Overview
+
+The **Integration** section in the Quiz Builder connects Quizify with the tools you already use.
+
+From this section you can:
+
+- Browse integrations by category
+- Connect an app with an API key, Pixel ID, Measurement ID, or webhook URL
+- Choose a marketing list or audience (where required)
+- Customize review widget settings
+- Disconnect an integration when you no longer need it
+- See what contact details, tags, answers, and events each app receives
+
+Open it from:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit / Create Quiz → Integration**
+
+---
+
+## Navigation
+
+Open Integration like this:
+
+1. Go to **Shopify Admin → Apps → Quizify**.
+2. Open a quiz from **Home** or **My Quizzes** (click **Edit** or create a new quiz).
+3. In the Quiz Builder, click **Integration** in the left icon menu.
+
+Path example:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit → Integration**
+
+---
+
+## Before You Start
+
+1. Add a **User Form** (or other fields) so users can share an email when you want marketing tools to sync leads.
+2. Have your API key, Pixel ID, Measurement ID, or webhook URL ready from the other app.
+3. Decide whether this quiz should sync to a specific list or audience.
+4. Some integrations may depend on your Quizify plan.
+
+**Important:** Most marketing and automation syncs need an **email** from the quiz submission. If no email is collected, those tools may not receive the lead.
+
+---
+
+## How to Use
+
+1. Open your quiz in the Quiz Builder.
+2. Click **Integration** in the left icon menu.
+3. Choose a **Category** on the left (or leave **All** selected).
+4. In the center, click the integration card you want.
+5. In the right panel, enter the required key or ID.
+6. Click **Connect**.
+7. If asked, choose a **list** or **audience**, then save your settings.
+8. Click **Save** in the Quiz Builder if prompted.
+9. Publish and test the quiz so a real submission can sync.
+
+---
+
+## Page Overview
+
+When **Integration** is selected, you will see:
+
+- **Category list (left)** — Filter integrations by type
+- **Integration cards (center)** — Browse available apps; connected ones show a **Connected** badge
+- **Connect panel (right)** — Enter keys, choose lists, manage review settings, or disconnect
+
+### Categories
+
+<table>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Integrations</th>
+      <th>What they are for</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>All</strong></td>
+      <td>All available apps</td>
+      <td>Browse every integration in one list</td>
+    </tr>
+    <tr>
+      <td><strong>Reviews</strong></td>
+      <td>Judge.me, Loox, Trustwill (Trustoo)</td>
+      <td>Show product ratings and review counts on quiz result products</td>
+    </tr>
+    <tr>
+      <td><strong>Marketing</strong></td>
+      <td>Mailchimp, Klaviyo, ActiveCampaign, Omnisend, Brevo</td>
+      <td>Send quiz leads to your email or CRM lists</td>
+    </tr>
+    <tr>
+      <td><strong>Tracking &amp; Analytics</strong></td>
+      <td>Facebook Pixel, Google Analytics</td>
+      <td>Track quiz activity for ads and analytics</td>
+    </tr>
+    <tr>
+      <td><strong>Automation</strong></td>
+      <td>Make, Zapier</td>
+      <td>Send quiz data to webhooks for custom workflows</td>
+    </tr>
+    <tr>
+      <td><strong>Shopify</strong></td>
+      <td>Shopify Customers</td>
+      <td>Create or update Shopify customers from User Form details</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## Connect an Integration
+
+### Marketing apps (Mailchimp, Klaviyo, ActiveCampaign, Omnisend, Brevo)
+
+1. Open **Integration → Marketing** (or **All**).
+2. Click the app card.
+3. Enter your **Private API Key**.
+4. For **ActiveCampaign**, also enter your **API URL**.
+5. Click **Connect**.
+6. For Mailchimp, Klaviyo, ActiveCampaign, and Brevo, choose a **list** or **audience**.
+7. Keep the connection enabled for this quiz.
+
+Helpful setup tips appear in the connect panel for each app. Some apps also include a **Learn more** link.
+
+### Tracking & Analytics (Facebook Pixel, Google Analytics)
+
+1. Open **Integration → Tracking & Analytics**.
+2. Click **Facebook pixel** or **Google analytics**.
+3. Enter your **Facebook Pixel ID** or **Google Analytics Tracking / Measurement ID**.
+4. Click **Connect**.
+
+### Automation (Make, Zapier)
+
+1. Open **Integration → Automation**.
+2. Click **Make** or **Zapier**.
+3. Paste your webhook URL (Catch Hook / webhook).
+4. Click **Connect**.
+
+### Reviews (Judge.me, Loox, Trustwill)
+
+1. Open **Integration → Reviews**.
+2. Click the review app card.
+3. Connect the app.
+4. Optionally set:
+   - **Hide when no review**
+   - Icon primary color
+   - Icon secondary color
+5. Save your settings.
+
+Review integrations show ratings on recommended products. They do not send marketing lead lists the same way email tools do.
+
+### Shopify Customers
+
+1. Open **Integration → Shopify**.
+2. Click **Shopify Customers**.
+3. Connect the integration.
+4. Make sure your quiz has a **User Form** with first name, last name, and email visible.
+
+---
+
+## Manage a Connected Integration
+
+When an integration is connected:
+
+- The card shows a **Connected** badge
+- The right panel shows manage options for that app
+- You can update list selection (marketing apps), review colors, or other settings
+- You can **Disconnect** the app
+
+### Disconnect
+
+1. Open the connected integration.
+2. Click **Disconnect**.
+3. Confirm in the dialog.
+4. The app returns to a not-connected state for this quiz.
+
+**Note:** Only one review app is typically active at a time. Connecting another review app may ask you to replace the current one. TODO: Verify exact swap behavior in your store if the prompt wording differs.
+
+---
+
+## What Data Each Integration Receives
+
+This section lists **what data Quizify sends** (or uses) for each connected app.
+
+**Important**
+
+- Most marketing and automation syncs need a submitted **email**. If email is missing, sync is skipped.
+- A default **Quizify** tag (or source) is often added so you can find quiz leads later.
+- Exact field names can vary slightly by tool.
+
+### When data is sent
+
+Quizify typically syncs after a quiz submission on the live storefront.
+
+Data usually comes from:
+
+- **User Form** fields (email, first name, last name, phone, newsletter consent)
+- **Answer tags** from Single / Multiple selection answers
+- **Quiz title** and result details
+- **Recommended products** (for some automation payloads)
+- **Question and answer text** (for Zapier and Make)
+
+### Marketing integrations
+
+#### Mailchimp
+
+**Needs:** API key + selected audience/list + submitted email
+
+**Sends / creates:**
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Email</strong></td>
+      <td>Subscriber email address</td>
+    </tr>
+    <tr>
+      <td><strong>First name</strong></td>
+      <td>Mapped to Mailchimp <strong>FNAME</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Last name</strong></td>
+      <td>Mapped to Mailchimp <strong>LNAME</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Phone</strong></td>
+      <td>Mapped to Mailchimp <strong>PHONE</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Tags</strong></td>
+      <td><strong>Quizify</strong>, answer tags, optional quiz score tag, optional product type tag</td>
+    </tr>
+  </tbody>
+</table>
+
+- Contacts are added or updated in the selected list.
+- Score and product-type tags appear when those result values exist for the quiz.
+
+#### Klaviyo
+
+**Needs:** API key + selected list + submitted email
+
+**Sends / creates:**
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Email</strong></td>
+      <td>Profile email</td>
+    </tr>
+    <tr>
+      <td><strong>First name</strong></td>
+      <td>Profile first name</td>
+    </tr>
+    <tr>
+      <td><strong>Last name</strong></td>
+      <td>Profile last name</td>
+    </tr>
+    <tr>
+      <td><strong>Phone</strong></td>
+      <td>Profile phone number (when provided)</td>
+    </tr>
+    <tr>
+      <td><strong>source</strong></td>
+      <td>Set to <strong>Quizify</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Quiz Title</strong></td>
+      <td>Name of the quiz</td>
+    </tr>
+    <tr>
+      <td><strong>Tags</strong></td>
+      <td><strong>Quizify</strong> plus answer tags</td>
+    </tr>
+    <tr>
+      <td><strong>Quiz score</strong></td>
+      <td>Included when the quiz has a score result</td>
+    </tr>
+    <tr>
+      <td><strong>Product type</strong></td>
+      <td>Included when a personalized/product-type result exists</td>
+    </tr>
+  </tbody>
+</table>
+
+#### ActiveCampaign
+
+**Needs:** API key + API URL + selected list + submitted email
+
+**Sends / creates:**
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Email</strong></td>
+      <td>Contact email</td>
+    </tr>
+    <tr>
+      <td><strong>First name</strong></td>
+      <td>Contact first name</td>
+    </tr>
+    <tr>
+      <td><strong>Last name</strong></td>
+      <td>Contact last name</td>
+    </tr>
+    <tr>
+      <td><strong>Phone</strong></td>
+      <td>Contact phone</td>
+    </tr>
+    <tr>
+      <td><strong>Tags</strong></td>
+      <td><strong>Quizify</strong> plus answer tags</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Brevo
+
+**Needs:** API key + selected list + submitted email
+
+**Sends / creates:**
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Email</strong></td>
+      <td>Contact email</td>
+    </tr>
+    <tr>
+      <td><strong>FIRSTNAME</strong></td>
+      <td>First name</td>
+    </tr>
+    <tr>
+      <td><strong>LASTNAME</strong></td>
+      <td>Last name</td>
+    </tr>
+    <tr>
+      <td><strong>SMS</strong></td>
+      <td>Phone number</td>
+    </tr>
+    <tr>
+      <td><strong>TAGS</strong></td>
+      <td><strong>Quizify</strong> plus answer tags</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Omnisend
+
+**Needs:** API key + submitted email
+
+**Sends / creates:**
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Email</strong></td>
+      <td>Contact email</td>
+    </tr>
+    <tr>
+      <td><strong>First name</strong></td>
+      <td>Contact first name</td>
+    </tr>
+    <tr>
+      <td><strong>Last name</strong></td>
+      <td>Contact last name</td>
+    </tr>
+    <tr>
+      <td><strong>Phone</strong></td>
+      <td>Contact phone</td>
+    </tr>
+    <tr>
+      <td><strong>Tags</strong></td>
+      <td><strong>Quizify</strong> plus answer tags</td>
+    </tr>
+  </tbody>
+</table>
+
+### Automation integrations
+
+Zapier and Make receive a richer webhook payload than email tools.
+
+#### Zapier and Make (same payload style)
+
+**Needs:** Webhook URL + submitted email
+
+**Sends:**
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>quiz_title</strong></td>
+      <td>Quiz name</td>
+    </tr>
+    <tr>
+      <td><strong>email</strong></td>
+      <td>User email</td>
+    </tr>
+    <tr>
+      <td><strong>first_name</strong></td>
+      <td>First name</td>
+    </tr>
+    <tr>
+      <td><strong>last_name</strong></td>
+      <td>Last name</td>
+    </tr>
+    <tr>
+      <td><strong>phone</strong></td>
+      <td>Phone number</td>
+    </tr>
+    <tr>
+      <td><strong>status</strong></td>
+      <td><strong>subscribed</strong> or <strong>unsubscribed</strong> based on newsletter confirmation</td>
+    </tr>
+    <tr>
+      <td><strong>statusDate</strong></td>
+      <td>Date of the sync (YYYY-MM-DD)</td>
+    </tr>
+    <tr>
+      <td><strong>tags</strong></td>
+      <td>Includes <strong>source: quizify</strong></td>
+    </tr>
+    <tr>
+      <td><strong>product-recommendation</strong></td>
+      <td>Recommendation type label (for example Normal, Score, Personalized, or Thank you page)</td>
+    </tr>
+    <tr>
+      <td><strong>product-names</strong></td>
+      <td>Recommended product names (when available)</td>
+    </tr>
+    <tr>
+      <td><strong>product-link-type</strong></td>
+      <td>Product source/link type (when applicable)</td>
+    </tr>
+    <tr>
+      <td><strong>product_result</strong></td>
+      <td>Quiz score (for score-based results)</td>
+    </tr>
+    <tr>
+      <td><strong>product_type_answer</strong></td>
+      <td>Product type / personalized result title (when applicable)</td>
+    </tr>
+    <tr>
+      <td><strong>type-page-url</strong></td>
+      <td>Result page redirect URL (when set)</td>
+    </tr>
+    <tr>
+      <td><strong>question-&#123;id&#125;</strong></td>
+      <td>Each question title</td>
+    </tr>
+    <tr>
+      <td><strong>answer-&#123;id&#125;</strong></td>
+      <td>The user’s answer(s) for that question</td>
+    </tr>
+    <tr>
+      <td><strong>answers_tags-&#123;id&#125;</strong></td>
+      <td>Answer tags for that question (when present)</td>
+    </tr>
+  </tbody>
+</table>
+
+**Example (simplified)**
+
+- `quiz_title`: Skin Quiz  
+- `email`: priya@example.com  
+- `first_name`: Priya  
+- `product-recommendation`: Score recommendation  
+- `question-12`: What is your skin type?  
+- `answer-12`: Dry  
+
+### Tracking & Analytics
+
+#### Google Analytics
+
+**Needs:** Measurement ID or Tracking ID (for example `G-XXXXXXXX` or `UA-XXXXXXXX-X`)
+
+**Events Quizify can send:**
+
+<table>
+  <thead>
+    <tr>
+      <th>Event</th>
+      <th>When it happens</th>
+      <th>Extra data</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>quiz_load</strong></td>
+      <td>Quiz loads on the storefront</td>
+      <td>Quiz shortcode and title</td>
+    </tr>
+    <tr>
+      <td><strong>start_quiz</strong></td>
+      <td>User starts the quiz</td>
+      <td>Quiz shortcode and title</td>
+    </tr>
+    <tr>
+      <td><strong>submit_quiz</strong></td>
+      <td>User successfully submits the quiz</td>
+      <td>Quiz shortcode and title (plus submit details when available)</td>
+    </tr>
+    <tr>
+      <td><strong>add_to_cart</strong></td>
+      <td>User adds a recommended product to cart</td>
+      <td>Product / variant details when available</td>
+    </tr>
+    <tr>
+      <td><strong>add_to_cart_all</strong></td>
+      <td>User adds all recommended products</td>
+      <td>Item count and variant IDs when available</td>
+    </tr>
+  </tbody>
+</table>
+
+- Tracking does not run in local preview the same way as the live storefront.
+- Events include `quiz_shortcode` and `quiz_title` when available.
+
+#### Facebook Pixel
+
+**Needs:** Facebook Pixel ID
+
+**What is stored:** Your Pixel ID for this quiz.
+
+**What is tracked:** Quiz-related Meta Pixel events on the storefront. TODO: Verify the exact event names shown in your Meta Events Manager for your Quizify version.
+
+### Shopify Customers
+
+**Needs:** Shopify Customers connected + User Form with first name, last name, and email
+
+**Sends / creates:**
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>First name</strong></td>
+      <td>From the User Form</td>
+    </tr>
+    <tr>
+      <td><strong>Last name</strong></td>
+      <td>From the User Form</td>
+    </tr>
+    <tr>
+      <td><strong>Email</strong></td>
+      <td>From the User Form</td>
+    </tr>
+    <tr>
+      <td><strong>Tags</strong></td>
+      <td><strong>Quizify</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+- Sync happens after a successful live quiz submission.
+- First name, last name, and email are all required for the customer sync.
+
+### Review integrations
+
+Review apps do **not** sync marketing contact lists like Mailchimp or Klaviyo.
+
+They use product review data so quiz result products can show ratings.
+
+#### Judge.me, Loox, and Trustwill (Trustoo)
+
+**Settings you can configure:**
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Hide when no review</strong></td>
+      <td>Hides review stars when a product has no reviews</td>
+    </tr>
+    <tr>
+      <td><strong>Icon primary color</strong></td>
+      <td>Filled star / primary review color</td>
+    </tr>
+    <tr>
+      <td><strong>Icon secondary color</strong></td>
+      <td>Empty star / secondary review color</td>
+    </tr>
+  </tbody>
+</table>
+
+**Product data used on results**
+
+- Average rating
+- Review count
+
+Judge.me and Loox read rating metafields from products. Trustwill (Trustoo) follows the same review display purpose. TODO: Verify Trustwill metafield details if your store shows different fields.
+
+### Quick comparison
+
+<table>
+  <thead>
+    <tr>
+      <th>Integration</th>
+      <th>Main data sent</th>
+      <th>Email required?</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mailchimp</td>
+      <td>Email, name, phone, tags</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Klaviyo</td>
+      <td>Email, name, phone, quiz title, tags, score/type</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>ActiveCampaign</td>
+      <td>Email, name, phone, tags</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Brevo</td>
+      <td>Email, name, phone, tags</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Omnisend</td>
+      <td>Email, name, phone, tags</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Zapier / Make</td>
+      <td>Contact + quiz answers + recommendation data</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Google Analytics</td>
+      <td>Quiz load, start, submit, add to cart events</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Facebook Pixel</td>
+      <td>Pixel ID connection / quiz tracking</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Shopify Customers</td>
+      <td>Name, email, Quizify tag</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>Judge.me / Loox / Trustwill</td>
+      <td>Review display settings + product ratings</td>
+      <td>No</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## Step-by-Step Guide
+
+### Connect Mailchimp (example)
+
+1. Add a **User Form** with email (and name/phone if you want them synced).
+2. Open **Integration**.
+3. Click **Mailchimp**.
+4. Paste your Mailchimp Private API Key.
+5. Click **Connect**.
+6. Choose the audience/list where leads should go.
+7. Save and publish the quiz.
+8. Complete a test quiz with an email address.
+9. Check Mailchimp for the new contact and tags.
+
+### Connect Zapier or Make (example)
+
+1. Create a Catch Hook / webhook in Zapier or Make.
+2. Copy the webhook URL.
+3. In Quizify, open **Integration → Automation**.
+4. Paste the URL and click **Connect**.
+5. Publish the quiz and submit a test response.
+6. Confirm the webhook received the quiz data.
+
+---
+
+## Notes
+
+- Integrations are set per quiz in the Quiz Builder.
+- Marketing syncs usually require a submitted **email**.
+- Add a **User Form** when you want leads synced to marketing, Shopify, Zapier, or Make.
+- Answer tags come from the tags you set on Single / Multiple selection answers.
+- Always **Save** after connecting or changing settings.
+- Always test with a real published quiz submission when checking synced data.
+- App Embed must be **ON** for quizzes to work on your storefront.
+- Some integrations may depend on your Quizify plan.

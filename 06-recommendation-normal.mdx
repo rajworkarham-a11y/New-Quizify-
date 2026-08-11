@@ -1,0 +1,714 @@
+---
+Title: Quiz Builder Recommendation Normal <br/>
+Description: Learn how to set up Normal recommendations with answer mapping, Result Action, result page sections, and Products settings.
+---
+
+# Quiz Builder Recommendation Normal
+
+## Overview
+
+**Normal** lets you recommend products based on users’ selected answers.
+
+Use this option to create personalized recommendations by linking answers (or groups of answers) to products, variants, collections, or tags.
+
+From this page you can:
+
+- Configure recommendation settings and map supported questions
+- Customize **Result Action**
+- Build the result page with HTML, Rich Text, Hero Banner, and more
+- Customize the **Products** section
+
+Open it from:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit / Create Quiz → Recommendation → Normal**
+
+---
+
+## Navigation
+
+1. Go to **Shopify Admin → Apps → Quizify**.
+2. Open a quiz from **Home** or **My Quizzes** (click **Edit** or create a new quiz).
+3. In the Quiz Builder, click **Recommendation** in the left icon menu.
+4. Select **Normal**.
+
+Path example:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit → Recommendation → Normal**
+
+---
+
+## How to Use
+
+1. Open **Recommendation** and select **Normal**.
+2. Configure recommendation settings and map answers on supported questions.
+3. Customize **Result Action**.
+4. Add result page sections (HTML, Rich Text, Hero Banner, Image with Text, Video).
+5. Customize the **Products** section.
+6. Check the center preview, then click **Save**.
+
+---
+
+## Page Overview
+
+When **Normal** is selected, you will see:
+
+- **Builder list (left)** — Questions for answer mapping, **Result Action**, **Result page** sections (including **Products**), and **Add section**
+- **Center preview** — Live preview of the result page
+- **Settings panel (right)** — Recommendation type, Type dropdown, Result options, and section/block settings
+
+---
+
+## 1. Recommendation
+
+Configure Normal recommendation settings and assign recommendations to supported question types.
+
+### Type
+
+Choose the recommendation **Type**. Only one type can be selected:
+
+<table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>What you assign</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Product</strong></td>
+      <td>Recommend products</td>
+    </tr>
+    <tr>
+      <td><strong>Variants</strong></td>
+      <td>Recommend product variants</td>
+    </tr>
+    <tr>
+      <td><strong>Collection</strong></td>
+      <td>Recommend collections</td>
+    </tr>
+    <tr>
+      <td><strong>Tag</strong></td>
+      <td>Recommend by product tags</td>
+    </tr>
+  </tbody>
+</table>
+
+### Result options
+
+#### Products, Variants, and Tags
+
+When **Type** is **Product**, **Variants**, or **Tag**, these Result options are available:
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Exact matches</strong></td>
+      <td>Shows recommendations only when a user’s answers exactly match the conditions you set</td>
+    </tr>
+    <tr>
+      <td><strong>Partial matches</strong></td>
+      <td>Appears when Exact matches is enabled · Shows the most matched products if no exact match is found</td>
+    </tr>
+    <tr>
+      <td><strong>Product limit</strong></td>
+      <td>Sets the maximum number of products to display · Range 1–50 when enabled</td>
+    </tr>
+    <tr>
+      <td><strong>Hide unavailable products</strong></td>
+      <td>Hide or show unavailable products and variants</td>
+    </tr>
+    <tr>
+      <td><strong>Show last result</strong></td>
+      <td>Shows the user’s previous result if they took the quiz before, or starts from the beginning</td>
+    </tr>
+    <tr>
+      <td><strong>Show randomise product order</strong></td>
+      <td>Randomly shuffles the recommended product order for each user</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Collections
+
+When **Type** is **Collection**, Exact matches and Product limit are not shown. Available options:
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Hide unavailable products</strong></td>
+      <td>Hide or show unavailable products and variants</td>
+    </tr>
+    <tr>
+      <td><strong>Show last result</strong></td>
+      <td>Shows the user’s previous result if they took the quiz before, or starts from the beginning</td>
+    </tr>
+    <tr>
+      <td><strong>Show randomise product order</strong></td>
+      <td>Randomly shuffles the recommended product order for each user</td>
+    </tr>
+  </tbody>
+</table>
+
+### Supported question types
+
+Normal recommendation mapping works with these question types:
+
+<table>
+  <thead>
+    <tr>
+      <th>Question type</th>
+      <th>How mapping works</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Single Choice</strong></td>
+      <td>Assign a recommendation to each answer option</td>
+    </tr>
+    <tr>
+      <td><strong>Multiple Choice</strong></td>
+      <td>Assign a recommendation to each answer option</td>
+    </tr>
+    <tr>
+      <td><strong>Feedback</strong></td>
+      <td>Assign recommendations to three ranges: Least Likely, Average, Most Likely</td>
+    </tr>
+    <tr>
+      <td><strong>Rating</strong></td>
+      <td>Assign recommendations to three groups: Unlikely, About as likely as not, Likely</td>
+    </tr>
+  </tbody>
+</table>
+
+In the left sidebar, questions may appear with short labels (for example **Single**, **Multi**, **Feedback**, **Rating**).
+
+### Answer mapping
+
+Assign recommendations to each answer option based on the selected recommendation **Type**.
+
+#### Single Choice
+
+1. Open the Single Choice question in the left list.
+2. Each answer option includes a **Select** button.
+3. Click **Select** to assign the chosen recommendation to that answer.
+4. After assignment, click **Change** to replace the existing recommendation.
+
+#### Multiple Choice
+
+1. Open the Multiple Choice question in the left list.
+2. Each answer option includes a **Select** button.
+3. Click **Select** to assign the chosen recommendation to that answer.
+4. After assignment, click **Change** to replace the existing recommendation.
+
+#### Feedback
+
+The Feedback question type is divided into three ranges:
+
+- **Least Likely**
+- **Average**
+- **Most Likely**
+
+Assign recommendations separately for each range using **Select**. After assignment, use **Change** to replace it.
+
+#### Rating
+
+The Rating question type is divided into three groups:
+
+- **Unlikely**
+- **About as likely as not**
+- **Likely**
+
+Assign recommendations separately for each group using **Select**. After assignment, use **Change** to replace it.
+
+**Note:** The **Select** button label changes based on the selected recommendation type (for example products, variants, collections, or tags). After a recommendation is assigned, the button changes to **Change**.
+
+---
+
+## 2. Result Action
+
+Customize the actions displayed on the result page (for example **Retake quiz**, **Cart**, and **Checkout**).
+
+### Section visibility
+
+1. Hover over **Result Action**.
+2. Click the **Eye** icon to hide or show the Result Action section.
+
+### Retake quiz
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Retake quiz</strong></td>
+      <td>Customize the Retake quiz label · Max 25 characters</td>
+    </tr>
+  </tbody>
+</table>
+
+### Cart
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Cart button</strong></td>
+      <td>Enable or disable the Cart button on the result page</td>
+    </tr>
+    <tr>
+      <td><strong>Cart button</strong> text</td>
+      <td>Customize the Cart button label · Max 25 characters</td>
+    </tr>
+  </tbody>
+</table>
+
+### Checkout
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Checkout button</strong></td>
+      <td>Enable or disable the Checkout button on the result page</td>
+    </tr>
+    <tr>
+      <td><strong>Checkout</strong> text</td>
+      <td>Customize the Checkout button label · Max 25 characters</td>
+    </tr>
+  </tbody>
+</table>
+
+### Style
+
+Result Action style settings match **Thank You Page → Result Action**, including:
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Options / details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Background Color</strong></td>
+      <td>Background color of the Result Action bar</td>
+    </tr>
+    <tr>
+      <td><strong>Section Placement</strong></td>
+      <td>Top or Bottom</td>
+    </tr>
+    <tr>
+      <td><strong>Sticky position</strong></td>
+      <td>Only when Section Placement is Top · Keeps the bar fixed while scrolling · On your store, this only applies to fullsize popup quizzes</td>
+    </tr>
+    <tr>
+      <td><strong>Font Color</strong></td>
+      <td>Text color</td>
+    </tr>
+    <tr>
+      <td><strong>Font Size</strong></td>
+      <td>8 px – 50 px</td>
+    </tr>
+    <tr>
+      <td><strong>Font Weight</strong></td>
+      <td>Light, Regular, Semi Bold, Bold</td>
+    </tr>
+    <tr>
+      <td><strong>Section Spacing</strong></td>
+      <td>Top and Bottom · 0 px – 100 px each</td>
+    </tr>
+    <tr>
+      <td><strong>Link Type</strong></td>
+      <td>Anchor or Button (per action)</td>
+    </tr>
+    <tr>
+      <td><strong>Position</strong></td>
+      <td>Left, Center, or Right (per action)</td>
+    </tr>
+    <tr>
+      <td><strong>Button Style</strong></td>
+      <td>Only when Link Type is Button · Background Color, Border Color, Border Width (0–10 px), Corner Radius (0–50 px)</td>
+    </tr>
+  </tbody>
+</table>
+
+For full Thank You Page Result Action style details, see the **Quiz Builder Recommendation Thank You Page** help article.
+
+---
+
+## 3. Result Page Sections
+
+Build the result page with content sections (same section types used on Thank You / Fallback pages).
+
+Available sections include:
+
+<table>
+  <thead>
+    <tr>
+      <th>Section</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Discount</strong></td>
+      <td>Shows a coupon code users can copy</td>
+    </tr>
+    <tr>
+      <td><strong>HTML</strong></td>
+      <td>Adds custom HTML to the result page</td>
+    </tr>
+    <tr>
+      <td><strong>Rich Text</strong></td>
+      <td>Adds Heading, Text, and Button blocks</td>
+    </tr>
+    <tr>
+      <td><strong>Hero Banner</strong></td>
+      <td>Full-width banner with image and content blocks (max 3 blocks)</td>
+    </tr>
+    <tr>
+      <td><strong>Image with Text</strong></td>
+      <td>Image beside text and button blocks (max 4 blocks)</td>
+    </tr>
+    <tr>
+      <td><strong>Video</strong></td>
+      <td>Shopify-hosted or embedded video</td>
+    </tr>
+  </tbody>
+</table>
+
+Use **+ Add section** to add sections. Hover a section to **Hide/Show**, **Delete**, or **Drag** to reorder.
+
+For full section and block settings, see the **Quiz Builder Recommendation Thank You Page** help article.
+
+---
+
+## 4. Products Section (Result Page Settings)
+
+The **Products** section displays the recommended products on the result page. Customize the product card layout by adding, removing, reordering, and styling product blocks.
+
+### Section actions
+
+Hover over **Products** to:
+
+- **Drag** — Reorder the Products section
+- **Hide/Show** — Enable or disable the section with the Eye icon
+- **Delete** — Remove the Products section from the result page
+
+### Layout
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Desktop columns</strong></td>
+      <td>Number of product cards per row on desktop · 1 to 4</td>
+    </tr>
+    <tr>
+      <td><strong>Mobile columns</strong></td>
+      <td>Number of product cards per row on mobile · 1 to 2</td>
+    </tr>
+    <tr>
+      <td><strong>Image ratio</strong></td>
+      <td>Adaptive image, Square image, Landscape image, or Portrait image</td>
+    </tr>
+    <tr>
+      <td><strong>Equal card height</strong></td>
+      <td>Makes all product cards in the same row equal height when titles or content vary in length</td>
+    </tr>
+  </tbody>
+</table>
+
+**Note:** Adaptive image uses a uniform square frame and crops each image consistently so product cards stay aligned.
+
+### Cart
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Add to cart all</strong></td>
+      <td>Shows an Add to cart all control so customers can add all recommended products in one click</td>
+    </tr>
+    <tr>
+      <td><strong>Add to cart all text</strong></td>
+      <td>Custom button label · Max 50 characters</td>
+    </tr>
+  </tbody>
+</table>
+
+**Note:** Add to cart all is available only when fewer than 10 products are displayed on the result page.
+
+### Load more button
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Button text</strong></td>
+      <td>Customize the Load more button label · Max 50 characters</td>
+    </tr>
+  </tbody>
+</table>
+
+This button appears only when additional recommended products are available. You can also style it under **Style → Load more button**.
+
+### Custom input field
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Show custom input</strong></td>
+      <td>Enable or disable custom input fields for recommended products (Yes)</td>
+    </tr>
+    <tr>
+      <td><strong>Label name</strong></td>
+      <td>Shown when custom input is enabled · Used as the placeholder above price</td>
+    </tr>
+  </tbody>
+</table>
+
+### Product actions & messages
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>No match found</strong></td>
+      <td>Message shown when no products match the recommendation criteria</td>
+    </tr>
+  </tbody>
+</table>
+
+### Custom CSS
+
+Add **Custom CSS** to customize the appearance and layout of the Products section (plan permitting).
+
+### Style
+
+#### Background
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Background color</strong></td>
+      <td>Background color of the Products section</td>
+    </tr>
+    <tr>
+      <td><strong>Product caption background color</strong></td>
+      <td>Background color behind each product’s information</td>
+    </tr>
+    <tr>
+      <td><strong>Text alignment</strong></td>
+      <td>Left, Center, or Right</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Product spacing
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Max gap between products</strong></td>
+      <td>Horizontal spacing between product cards · 0% to 20%</td>
+    </tr>
+    <tr>
+      <td><strong>Enable product shadow</strong></td>
+      <td>Show or hide the shadow around each product card</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Load more button style
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Background color</strong></td>
+      <td>Button background</td>
+    </tr>
+    <tr>
+      <td><strong>Font color</strong></td>
+      <td>Button text color</td>
+    </tr>
+    <tr>
+      <td><strong>Font weight</strong></td>
+      <td>Light, Regular, Semi Bold, Bold</td>
+    </tr>
+    <tr>
+      <td><strong>Font size</strong></td>
+      <td>Button text size</td>
+    </tr>
+    <tr>
+      <td><strong>Border color</strong></td>
+      <td>Button border color</td>
+    </tr>
+    <tr>
+      <td><strong>Border width</strong></td>
+      <td>Border thickness</td>
+    </tr>
+    <tr>
+      <td><strong>Corner radius</strong></td>
+      <td>Button corner roundness</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Add to cart all style
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Font size</strong></td>
+      <td>Button text size</td>
+    </tr>
+    <tr>
+      <td><strong>Font weight</strong></td>
+      <td>Light, Regular, Semi Bold, Bold</td>
+    </tr>
+    <tr>
+      <td><strong>Font color</strong></td>
+      <td>Button text color</td>
+    </tr>
+    <tr>
+      <td><strong>Link position</strong></td>
+      <td>Above products or Below products</td>
+    </tr>
+    <tr>
+      <td><strong>Link type</strong></td>
+      <td>Button or Text link</td>
+    </tr>
+    <tr>
+      <td><strong>Redirect after add to cart</strong></td>
+      <td>None, Cart page, or Checkout page</td>
+    </tr>
+    <tr>
+      <td><strong>Button style</strong></td>
+      <td>Only when Link type is Button · Background color, Border color, Border width, Corner radius</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Section spacing
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Range</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Top</strong></td>
+      <td>0 px – 100 px</td>
+    </tr>
+    <tr>
+      <td><strong>Bottom</strong></td>
+      <td>0 px – 100 px</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## Step-by-Step Guide
+
+### Set up Normal product recommendations
+
+1. Open **Recommendation** and select **Normal**.
+2. Set **Type** and **Result options**.
+3. Map answers on supported questions with **Select**.
+4. Customize **Result Action**.
+5. Add result page sections (HTML, Rich Text, Hero Banner, and more) as needed.
+6. Open **Products** and set layout, Add to cart all, and style.
+7. Preview the result page, then click **Save**.
+
+---
+
+## Notes
+
+- Always click **Save** after editing Normal recommendations.
+- Only one recommendation **Type** can be selected at a time.
+- Collections do not show Exact matches or Product limit.
+- Add to cart all only appears when fewer than 10 products are shown.
+- Use the Eye icon to hide sections without deleting them.
+- App Embed must be **ON** for quizzes to work on your storefront.

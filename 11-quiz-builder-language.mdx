@@ -1,0 +1,393 @@
+---
+Title: Quiz Builder Language <br/>
+Description: Learn how to set the quiz language and customize system messages, hints, and validation error messages in the Quiz Builder.
+---
+
+# Quiz Builder Language
+
+## Overview
+
+Configure the language used throughout the quiz, including system messages and validation errors.
+
+From **Language** you can:
+
+- Choose the display language for your quiz
+- Customize **System messages** (button text, loader text, and hints)
+- Customize **Error messages** (validation text)
+
+Open it from:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit / Create Quiz → Language**
+
+---
+
+## Navigation
+
+Open Language like this:
+
+1. Go to **Shopify Admin → Apps → Quizify**.
+2. Open a quiz from **Home** or **My Quizzes** (click **Edit** or create a new quiz).
+3. In the Quiz Builder, click **Language** in the left icon menu.
+4. Choose **Language**, **System messages**, or **Error messages** in the left list.
+
+Path example:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit → Language**
+
+---
+
+## Before You Start
+
+1. Build your quiz questions first so you can preview labels in the center preview.
+2. Decide whether to use a supported language or **Custom Language**.
+3. Plan any custom button text, hints, and validation messages.
+4. Click **Save** after you change language settings.
+
+**Tip:** You can restore default messages by switching to another language or reselecting the current language. Changing language replaces your custom text with that language’s presets.
+
+---
+
+## How to Use
+
+1. Open your quiz in the Quiz Builder.
+2. Click **Language**.
+3. Select a language (or **Custom Language**).
+4. Open **System messages** to edit button labels, loader text, and hints.
+5. Open **Error messages** to edit validation text.
+6. Check the center preview.
+7. Click **Save**.
+
+---
+
+## Page Overview
+
+When **Language** is selected, you will see:
+
+- **Builder list (left)** — **Language**, **System messages**, and **Error messages**
+- **Center preview** — Shows how labels and buttons appear in the quiz
+- **Settings panel (right)** — Edit the selected language fields
+
+---
+
+## Language
+
+Choose the display language for your quiz.
+
+Open **Language** in the left list.
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Language</strong></td>
+      <td>Select a language from the supported language list</td>
+    </tr>
+    <tr>
+      <td><strong>Search Language</strong></td>
+      <td>Quickly find a language using the search field</td>
+    </tr>
+    <tr>
+      <td><strong>Custom Language</strong></td>
+      <td>Select <strong>Custom Language</strong> to manually translate all system text for unsupported languages</td>
+    </tr>
+  </tbody>
+</table>
+
+When you change language, Quizify asks you to confirm. Switching replaces your custom text and labels with the selected language presets.
+
+---
+
+## System Messages
+
+Customize the default text used throughout the quiz.
+
+Open **System messages** in the left list.
+
+### Button & loader text
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Limit</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Next button label</strong></td>
+      <td>Max 30 characters</td>
+      <td>Customize the text on the Next button. Shown on the button that moves to the next question</td>
+    </tr>
+    <tr>
+      <td><strong>Submit button label</strong></td>
+      <td>Max 30 characters</td>
+      <td>Customize the text on the Submit button. Shown on the button in the last question</td>
+    </tr>
+    <tr>
+      <td><strong>Result page loader</strong></td>
+      <td>Max 50 characters</td>
+      <td>Customize the message shown while the quiz result is being calculated</td>
+    </tr>
+  </tbody>
+</table>
+
+### Hints
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Limit</th>
+      <th>What it does</th>
+      <th>Supported variables</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Selection range hint message</strong></td>
+      <td>Max 100 characters</td>
+      <td>Shown when users must select a minimum or maximum number of options</td>
+      <td><code>{{min_value}}</code>, <code>{{max_value}}</code></td>
+    </tr>
+    <tr>
+      <td><strong>Character limit</strong></td>
+      <td>Max 100 characters</td>
+      <td>Shown when the maximum character limit is reached</td>
+      <td><code>{{max_limit}}</code></td>
+    </tr>
+    <tr>
+      <td><strong>Number limit</strong></td>
+      <td>Max 100 characters</td>
+      <td>Shown when the maximum number of digits is reached</td>
+      <td><code>{{max_limit}}</code></td>
+    </tr>
+  </tbody>
+</table>
+
+**How to use variables**
+
+- Click a variable chip (for example `{{min_value}}`) to copy it, then paste it into your message.
+- Use `{{min_value}}` and `{{max_value}}` to show the allowed selection range to users.
+- Use `{{max_limit}}` to show the character limit or digit limit you set.
+
+**Example**
+
+- Selection range hint: `Choose between {{min_value}} and {{max_value}} options`
+- Character limit: `Maximum {{max_limit}} characters allowed`
+- Number limit: `Maximum {{max_limit}} digits allowed`
+
+---
+
+## Error Messages
+
+Customize the validation messages shown when users enter invalid or incomplete information.
+
+Open **Error messages** in the left list.
+
+**Tip:** You can restore the default messages by switching to another language or reselecting the current language.
+
+### Selection
+
+Customize validation messages for question selections.
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Limit</th>
+      <th>When it appears</th>
+      <th>Supported variables</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Answer selection required</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when a user tries to skip a required question</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><strong>Minimum selection required</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when users select fewer than the required minimum number of options</td>
+      <td><code>{{min_value}}</code></td>
+    </tr>
+    <tr>
+      <td><strong>Multiple selection range required</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when the number of selected options is outside the allowed range</td>
+      <td><code>{{min_value}}</code>, <code>{{max_value}}</code></td>
+    </tr>
+  </tbody>
+</table>
+
+Use `{{min_value}}` and `{{max_value}}` to show the min/max selections you configure.
+
+### Contact fields
+
+Customize validation messages for contact form fields.
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Limit</th>
+      <th>When it appears</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Email address is invalid</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when an invalid email address is entered</td>
+    </tr>
+    <tr>
+      <td><strong>Disposable email is used</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when a blocked disposable email address is entered</td>
+    </tr>
+    <tr>
+      <td><strong>Phone number is invalid</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when an invalid phone number is entered</td>
+    </tr>
+    <tr>
+      <td><strong>News &amp; offers required</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when newsletter subscription is required before continuing</td>
+    </tr>
+  </tbody>
+</table>
+
+### Error message
+
+Customize the default validation message.
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Limit</th>
+      <th>When it appears</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Required field</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when a required field is left empty</td>
+    </tr>
+  </tbody>
+</table>
+
+### File fields
+
+Customize validation messages for file upload questions.
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Limit</th>
+      <th>When it appears</th>
+      <th>Supported variables</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Invalid file type</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when an unsupported file format is uploaded</td>
+      <td><code>{{accepted_files}}</code></td>
+    </tr>
+    <tr>
+      <td><strong>File upload limit</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when uploaded files exceed the allowed file count or file size</td>
+      <td><code>{{max_files}}</code>, <code>{{max_size}}</code></td>
+    </tr>
+  </tbody>
+</table>
+
+- Use `{{accepted_files}}` to show the accepted file types you configure.
+- Use `{{max_files}}` and `{{max_size}}` to show your configured file limits.
+
+### Number fields
+
+Customize validation messages for Number question types.
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Limit</th>
+      <th>When it appears</th>
+      <th>Supported variables</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Number only</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when non-numeric characters are entered</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td><strong>Minimum number</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when the entered value is less than the configured minimum</td>
+      <td><code>{{min_value}}</code></td>
+    </tr>
+    <tr>
+      <td><strong>Maximum number</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when the entered value exceeds the configured maximum</td>
+      <td><code>{{max_value}}</code></td>
+    </tr>
+    <tr>
+      <td><strong>Range number</strong></td>
+      <td>Max 100 characters</td>
+      <td>Displayed when the entered value falls outside the configured range</td>
+      <td><code>{{min_value}}</code>, <code>{{max_value}}</code></td>
+    </tr>
+  </tbody>
+</table>
+
+- Use `{{min_value}}` to show the minimum value you configure.
+- Use `{{max_value}}` to show the maximum value you configure.
+- Use `{{min_value}}` and `{{max_value}}` together to show your configured range.
+
+---
+
+## Step-by-Step Guide
+
+### Set a language and customize messages
+
+1. Open **Language**.
+2. Select a language or **Custom Language**.
+3. Confirm the change if prompted.
+4. Open **System messages**.
+5. Edit **Button & loader text** and **Hints**.
+6. Open **Error messages**.
+7. Edit Selection, Contact fields, Error message, File fields, and Number fields as needed.
+8. Use variable chips such as `{{min_value}}` where needed.
+9. Check the center preview.
+10. Click **Save**.
+
+---
+
+## Notes
+
+- Always click **Save** after language changes.
+- Changing language replaces custom translations with that language’s presets.
+- **Next button label** and **Submit button label** are limited to **30** characters.
+- **Result page loader** is limited to **50** characters.
+- Hint and error messages are limited to **100** characters.
+- Variables such as `{{min_value}}` are replaced with real values on the live quiz.
+- App Embed must be **ON** for quizzes to work on your storefront.

@@ -1,0 +1,382 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "aspen",
+  "name": "Quizify Help Center",
+  "colors": {
+    "primary": "#6459C7",
+    "light": "#ccc7fc",
+    "dark": "#4A4191"
+  },
+  "favicon": "/favicon.png",
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "https://arhamwebworks.com/contact/"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Get Quizify",
+      "href": "https://apps.shopify.com/quizify-product-quiz-feedback"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "index"
+            ]
+          },
+          {
+            "group": "Getting Started",
+            "pages": [
+              {
+                "group": "Basic Concepts",
+                "pages": [
+                  "getting-started/basic-concepts/how-quizify-works",
+                  "getting-started/basic-concepts/quiz-flow",
+                  "getting-started/basic-concepts/quiz-responses"
+                ]
+              },
+              {
+                "group": "Installation and Setup",
+                "pages": [
+                  "getting-started/installation-and-setup/installing-quizify",
+                  "getting-started/installation-and-setup/accessing-the-dashboard",
+                  "getting-started/installation-and-setup/dashboard-overview"
+                ]
+              },
+              {
+                "group": "First Quiz Creation",
+                "pages": [
+                  "getting-started/first-quiz-creation/quiz-creation-overview",
+                  "getting-started/first-quiz-creation/build-from-a-template",
+                  "getting-started/first-quiz-creation/build-from-scratch"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Quiz Management",
+            "pages": [
+              {
+                "group": "Quiz Setup",
+                "pages": [
+                  "quiz-creation-and-management/quiz-setup/creating-a-new-quiz",
+                  "quiz-creation-and-management/quiz-setup/editing-a-quiz",
+                  "quiz-creation-and-management/quiz-setup/duplicating-a-quiz",
+                  "quiz-creation-and-management/quiz-setup/deleting-a-quiz"
+                ]
+              },
+              {
+                "group": "Questions and Answers",
+                "pages": [
+                  "quiz-creation-and-management/questions-and-answers/adding-questions-to-your-quiz",
+                  "quiz-creation-and-management/questions-and-answers/question-types",
+                  "quiz-creation-and-management/questions-and-answers/adding-descriptions-to-answer",
+                  "quiz-creation-and-management/questions-and-answers/adding-images-to-answer",
+                  "quiz-creation-and-management/questions-and-answers/making-questions-required-or-optional",
+                  "quiz-creation-and-management/questions-and-answers/limiting-answer-selections",
+                  "quiz-creation-and-management/questions-and-answers/editing-questions-and-answers"
+                ]
+              },
+              {
+                "group": "Logic Jump",
+                "pages": [
+                  "quiz-creation-and-management/logic-jump/understanding-conditional-logic",
+                  "quiz-creation-and-management/logic-jump/setting-up-logic-jumps",
+                  "quiz-creation-and-management/logic-jump/showing-or-hiding-questions-based-on-answers",
+                  "quiz-creation-and-management/logic-jump/conditional-logic-examples-and-use-cases",
+                  "quiz-creation-and-management/logic-jump/troubleshooting-conditional-logic"
+                ]
+              },
+              {
+                "group": "Answer Tags",
+                "pages": [
+                  "quiz-creation-and-management/answer-tags/what-are-answer-tags",
+                  "quiz-creation-and-management/answer-tags/adding-tags-to-quiz-answers",
+                  "quiz-creation-and-management/answer-tags/using-answer-tags-to-segment-quiz-leads",
+                  "quiz-creation-and-management/answer-tags/how-answer-tags-sync-to-integrations"
+                ]
+              },
+              {
+                "group": "User Information Form",
+                "pages": [
+                  "quiz-creation-and-management/user-information-form/what-is-the-user-information-form",
+                  "quiz-creation-and-management/user-information-form/collecting-customer-information",
+                  "quiz-creation-and-management/user-information-form/marketing-consent"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Quiz Design and Customization",
+            "pages": [
+              {
+                "group": "Design Settings",
+                "pages": [
+                  "quiz-design-and-customization/design-settings/customising-your-quiz-design",
+                  "quiz-design-and-customization/design-settings/changing-quiz-fonts",
+                  "quiz-design-and-customization/design-settings/adding-custom-css-to-your-quiz"
+                ]
+              },
+              {
+                "group": "Advanced Display Options",
+                "pages": [
+                  "quiz-design-and-customization/advanced-display-options/quiz-display-behaviour-settings",
+                  "quiz-design-and-customization/advanced-display-options/customising-the-quiz-loader-and-animations",
+                  "quiz-design-and-customization/advanced-display-options/quizify-branding-on-your-quiz"
+                ]
+              },
+              {
+                "group": "Language",
+                "pages": [
+                  "quiz-design-and-customization/language/customising-quiz-button-and-label-text",
+                  "quiz-design-and-customization/language/setting-up-multi-language-text"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Product Recommendations",
+            "pages": [
+              {
+                "group": "How Recommendations Work",
+                "pages": [
+                  "product-recommendations/how-recommendations-work/how-product-recommendations-work",
+                  "product-recommendations/how-recommendations-work/normal-answer-based-recommendations",
+                  "product-recommendations/how-recommendations-work/linking-answers-to-products",
+                  "product-recommendations/how-recommendations-work/linking-answers-to-product-variants",
+                  "product-recommendations/how-recommendations-work/linking-answers-to-product-tags",
+                  "product-recommendations/how-recommendations-work/exact-match-and-partial-match",
+                  "product-recommendations/how-recommendations-work/score-based-recommendations",
+                  "product-recommendations/how-recommendations-work/type-based-recommendations"
+                ]
+              },
+              {
+                "group": "Setting Up Recommendations",
+                "pages": [
+                  "product-recommendations/setting-up-recommendations/linking-answers-to-collections",
+                  "product-recommendations/setting-up-recommendations/thank-you-page-with-no-product-recommendation"
+                ]
+              },
+              {
+                "group": "Score Recommendations",
+                "pages": [
+                  "product-recommendations/score-recommendations/understanding-quiz-scoring",
+                  "product-recommendations/score-recommendations/assigning-score-values-to-answers",
+                  "product-recommendations/score-recommendations/defining-score-ranges-and-outcome-labels",
+                  "product-recommendations/score-recommendations/setting-up-advanced-formula-based-scoring",
+                  "product-recommendations/score-recommendations/mapping-score-ranges-to-products",
+                  "product-recommendations/score-recommendations/displaying-the-score-on-the-result-page"
+                ]
+              },
+              {
+                "group": "Type Recommendations",
+                "pages": [
+                  "product-recommendations/type-recommendations/understanding-type-based-recommendations",
+                  "product-recommendations/type-recommendations/creating-result-types",
+                  "product-recommendations/type-recommendations/linking-answers-to-result-types",
+                  "product-recommendations/type-recommendations/mapping-result-types-to-products",
+                  "product-recommendations/type-recommendations/customising-the-appearance-of-each-result-type"
+                ]
+              },
+              {
+                "group": "Result Page",
+                "pages": [
+                  "product-recommendations/result-page/customising-the-result-page",
+                  "product-recommendations/result-page/customising-result-page-text-and-buttons",
+                  "product-recommendations/result-page/hiding-unavailable-products",
+                  "product-recommendations/result-page/randomising-product-order",
+                  "product-recommendations/result-page/adding-a-discount-coupon",
+                  "product-recommendations/result-page/setting-up-a-thank-you-page",
+                  "product-recommendations/result-page/using-quick-redirect-to-skip-the-thank-you-page"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Embedding and Display",
+            "pages": [
+              {
+                "group": "Embed Quiz",
+                "pages": [
+                  "embedding-and-display/embed-quiz/embedding-a-quiz-on-your-shopify-store",
+                  "embedding-and-display/embed-quiz/enabling-the-quizify-app-embed",
+                  "embedding-and-display/embed-quiz/adding-a-quiz-using-the-app-block",
+                  "embedding-and-display/embed-quiz/adding-a-quiz-to-your-homepage",
+                  "embedding-and-display/embed-quiz/adding-a-quiz-to-a-product-page",
+                  "embedding-and-display/embed-quiz/adding-a-quiz-to-a-collection-page",
+                  "embedding-and-display/embed-quiz/opening-a-quiz-via-a-link-or-button"
+                ]
+              },
+              {
+                "group": "Popup Display",
+                "pages": [
+                  "embedding-and-display/popup-display/setting-up-a-quiz-as-a-popup",
+                  "embedding-and-display/popup-display/configuring-popup-delay-and-display-frequency",
+                  "embedding-and-display/popup-display/triggering-the-popup-on-specific-pages"
+                ]
+              },
+              {
+                "group": "Display Behavior",
+                "pages": [
+                  "embedding-and-display/display-behavior/where-you-can-place-a-quiz-on-your-store",
+                  "embedding-and-display/display-behavior/how-quizzes-display-on-desktop-and-mobile",
+                  "embedding-and-display/display-behavior/mobile-responsiveness"
+                ]
+              },
+              {
+                "group": "Result Widget",
+                "pages": [
+                  "embedding-and-display/result-widget/result-widget"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Integrations and Automation",
+            "pages": [
+              {
+                "group": "Email and Marketing Tools",
+                "pages": [
+                  "integrations-and-automation/email-and-marketing-tools/connecting-email-marketing-platforms-an-overview",
+                  "integrations-and-automation/email-and-marketing-tools/connecting-klaviyo-to-quizify",
+                  "integrations-and-automation/email-and-marketing-tools/connecting-mailchimp-to-quizify",
+                  "integrations-and-automation/email-and-marketing-tools/connecting-active-campaign-to-quizify",
+                  "integrations-and-automation/email-and-marketing-tools/connecting-brevo-to-quizify",
+                  "integrations-and-automation/email-and-marketing-tools/connecting-omnisend-to-quizify",
+                  "integrations-and-automation/email-and-marketing-tools/sending-quiz-leads-to-your-email-platform"
+                ]
+              },
+              {
+                "group": "Customer Email Templates",
+                "pages": [
+                  "integrations-and-automation/customer-email-templates/setting-up-an-automated-post-quiz-email",
+                  "integrations-and-automation/customer-email-templates/customising-the-customer-email-template",
+                  "integrations-and-automation/customer-email-templates/using-dynamic-fields-in-the-customer-email"
+                ]
+              },
+              {
+                "group": "CRM and External Tools",
+                "pages": [
+                  "integrations-and-automation/crm-and-external-tools/connecting-quizify-to-zapier",
+                  "integrations-and-automation/crm-and-external-tools/connecting-quizify-to-make"
+                ]
+              },
+              {
+                "group": "Analytics Integrations",
+                "pages": [
+                  "integrations-and-automation/analytics-integrations/connecting-google-analytics-to-your-quiz",
+                  "integrations-and-automation/analytics-integrations/connecting-facebook-pixel-to-your-quiz"
+                ]
+              },
+              {
+                "group": "Review App Integrations",
+                "pages": [
+                  "integrations-and-automation/review-app-integrations/connecting-judge-me-to-display-reviews",
+                  "integrations-and-automation/review-app-integrations/connecting-loox-to-display-reviews",
+                  "integrations-and-automation/review-app-integrations/connecting-trustoo-to-display-reviews"
+                ]
+              },
+              {
+                "group": "Shopify",
+                "pages": [
+                  "integrations-and-automation/shopify/connecting-shopify-customers-to-quizify"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Submissions and Data",
+            "pages": [
+              {
+                "group": "Submissions",
+                "pages": [
+                  "submissions-and-data/submissions/viewing-quiz-submissions",
+                  "submissions-and-data/submissions/viewing-individual-quiz-responses",
+                  "submissions-and-data/submissions/understanding-submission-data"
+                ]
+              },
+              {
+                "group": "Analytics and Performance",
+                "pages": [
+                  "submissions-and-data/analytics-and-performance/understanding-your-quiz-analytics",
+                  "submissions-and-data/analytics-and-performance/tracking-quiz-dropoff-and-completion-rates",
+                  "submissions-and-data/analytics-and-performance/tracking-leads-and-revenue"
+                ]
+              },
+              {
+                "group": "Managing Data",
+                "pages": [
+                  "submissions-and-data/managing-data/exporting-quiz-responses",
+                  "submissions-and-data/managing-data/deleting-quiz-submission-data"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Account and Plans",
+            "pages": [
+              {
+                "group": "Plans and Limits",
+                "pages": [
+                  "account-and-plans/plans-and-limits/plans-and-pricing",
+                  "account-and-plans/plans-and-limits/feature-availability-by-plan",
+                  "account-and-plans/plans-and-limits/understanding-submission-limits"
+                ]
+              },
+              {
+                "group": "Billing",
+                "pages": [
+                  "account-and-plans/billing/upgrading-or-downgrading-your-plan",
+                  "account-and-plans/billing/billing-and-payment-issues"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              {
+                "group": "Quiz Display Issues",
+                "pages": [
+                  "troubleshooting/quiz-display-issues/quiz-not-showing-on-shopify-store",
+                  "troubleshooting/quiz-display-issues/quiz-not-loading",
+                  "troubleshooting/quiz-display-issues/embed-code-not-working",
+                  "troubleshooting/quiz-display-issues/quiz-changes-not-showing-on-the-storefront"
+                ]
+              },
+              {
+                "group": "Submission Issues",
+                "pages": [
+                  "troubleshooting/submission-issues/no-quiz-submissions-being-received"
+                ]
+              },
+              {
+                "group": "Integration Issues",
+                "pages": [
+                  "troubleshooting/integration-issues/integration-not-sending-quiz-data",
+                  "troubleshooting/integration-issues/email-platform-not-receiving-quiz-leads"
+                ]
+              },
+              {
+                "group": "General Issues",
+                "pages": [
+                  "troubleshooting/general-issues/quiz-loading-slowly",
+                  "troubleshooting/general-issues/unexpected-errors-in-the-quiz",
+                  "troubleshooting/general-issues/cart-drawer-not-updating-after-quiz-add-to-cart"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

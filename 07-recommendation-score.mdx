@@ -1,0 +1,527 @@
+---
+Title: Quiz Builder Recommendation Score <br/>
+Description: Learn how to set up Score recommendations with answer points, Result Action, fallback result pages, and result-wise score settings.
+---
+
+# Quiz Builder Recommendation Score
+
+## Overview
+
+**Score** recommendations assign points to answers, calculate a final score, then show products based on that score.
+
+Use Score when the right recommendation depends on the overall quiz result (for example mild vs strong preferences), not on a single answer alone.
+
+How it works:
+
+1. You assign a **score value** to each answer.
+2. Quizify calculates a **final score** (Basic sum, or an Advance formula).
+3. The final score matches a **result** (score range or custom score) that you mapped to products, variants, collections, or tags.
+
+From this page you can:
+
+- Configure recommendation settings and assign scores to supported questions
+- Customize **Result Action**
+- Build the **Fallback result** page (HTML, Rich Text, Hero Banner, and more)
+- Add results and configure each result’s settings
+
+Open it from:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit / Create Quiz → Recommendation → Score**
+
+You can also open **Watch tutorial** in the Score option for a video walkthrough.
+
+---
+
+## Navigation
+
+1. Go to **Shopify Admin → Apps → Quizify**.
+2. Open a quiz from **Home** or **My Quizzes** (click **Edit** or create a new quiz).
+3. In the Quiz Builder, click **Recommendation** in the left icon menu.
+4. Select **Score**.
+
+Path example:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit → Recommendation → Score**
+
+
+
+---
+
+## How to Use
+
+1. Open **Recommendation** and select **Score**.
+2. Configure recommendation settings and assign scores to supported questions.
+3. Customize **Result Action**.
+4. Set up the **Fallback result** page and its sections.
+5. Click **+ Add result** and configure each result’s settings and mapping separately if you want.
+6. Preview, then click **Save**.
+
+---
+
+## Page Overview
+
+When **Score** is selected, you will see:
+
+- **Builder list (left)** — Questions for score mapping, **Result Action**, **Fallback result**, other results, and **Result page** sections
+- **Center preview** — Live preview of the selected result page
+- **Settings panel (right)** — Score settings, result options, and content/design for the selected item
+
+---
+
+## 1. Recommendation
+
+Configure how score-based recommendations are calculated, and assign scores to supported question types.
+
+### Type
+
+Choose what to recommend on the result page. Only one type can be selected:
+
+<table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>What you assign</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Product</strong></td>
+      <td>Recommend products</td>
+    </tr>
+    <tr>
+      <td><strong>Variants</strong></td>
+      <td>Recommend product variants</td>
+    </tr>
+    <tr>
+      <td><strong>Collection</strong></td>
+      <td>Recommend collections</td>
+    </tr>
+    <tr>
+      <td><strong>Tag</strong></td>
+      <td>Recommend by product tags</td>
+    </tr>
+  </tbody>
+</table>
+
+**Note:** The Type dropdown appears when **Result options** is set to **Quizify result page**.
+
+### Result options
+
+Choose where users go after completing the quiz:
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Quizify result page</strong></td>
+      <td>Shows results on the Quizify result page with your configured outcomes, products, and sections</td>
+    </tr>
+    <tr>
+      <td><strong>Shopify page</strong></td>
+      <td>Sends users to a Shopify page or any external URL after quiz completion (set a Redirect URL per result)</td>
+    </tr>
+  </tbody>
+</table>
+
+### Result type
+
+Choose how quiz results are evaluated:
+
+<table>
+  <thead>
+    <tr>
+      <th>Result type</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Range score</strong></td>
+      <td>Displays a result when the total score falls within a predefined range (for example 0–20, 21–40)</td>
+    </tr>
+    <tr>
+      <td><strong>Custom score</strong></td>
+      <td>Creates personalized score categories using exact score values you define</td>
+    </tr>
+  </tbody>
+</table>
+
+### Score method
+
+Choose how the final score is calculated:
+
+<table>
+  <thead>
+    <tr>
+      <th>Score method</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Basic</strong></td>
+      <td>Calculates the final score by adding the values of the selected answers</td>
+    </tr>
+    <tr>
+      <td><strong>Advance</strong></td>
+      <td>Lets you build a custom scoring formula with questions and operators (+, −, ÷, ×)</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Advance formula
+
+When **Advance** is selected:
+
+1. Open **Score result formula**.
+2. Add questions from the list (type to show questions).
+3. Insert operators between questions using **+**, **−**, **÷**, or **×**.
+4. Remove tokens from the formula as needed.
+
+### Additional display options
+
+These options appear only when **Result options** is **Quizify result page**:
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Hide unavailable products</strong></td>
+      <td>Hide or show unavailable products and variants</td>
+    </tr>
+    <tr>
+      <td><strong>Show last result</strong></td>
+      <td>Shows the user’s previous result if they took the quiz before, or starts from the beginning</td>
+    </tr>
+    <tr>
+      <td><strong>Show randomise product order</strong></td>
+      <td>Randomly shuffles the recommended product order for each user</td>
+    </tr>
+  </tbody>
+</table>
+
+### Supported question types
+
+Score mapping is available for:
+
+- **Single Choice**
+- **Multiple Choice**
+- **Feedback**
+- **Rating**
+
+### Assign score values
+
+1. Open a supported question in the left Recommendation list.
+2. Enter an **Answer score** for each answer option.
+3. Save your quiz when finished.
+
+#### Feedback
+
+For Feedback questions, scores are assigned to these ranges:
+
+- **Least Likely**
+- **Average**
+- **Most Likely**
+
+#### Rating
+
+For Rating questions, scores are assigned to these groups:
+
+- **Unlikely**
+- **About as likely as not**
+- **Likely**
+
+**Tip:** Keep scores consistent across questions so ranges are easy to plan (for example 1 / 3 / 5).
+
+---
+
+## 2. Result Action
+
+Customize actions on the result page (for example **Retake quiz**, **Cart**, and **Checkout**).
+
+### Section visibility
+
+1. Hover over **Result Action**.
+2. Click the **Eye** icon to hide or show the section.
+
+### Retake quiz
+
+Customize the **Retake quiz** label · Max **25** characters.
+
+### Cart
+
+- Enable or disable the **Cart button**
+- Customize the Cart button label · Max **25** characters
+
+### Checkout
+
+- Enable or disable the **Checkout button**
+- Customize the Checkout label · Max **25** characters
+
+### Style
+
+Result Action style matches **Thank You Page → Result Action**, including:
+
+- Background Color
+- Section Placement (Top / Bottom)
+- Sticky position (when Top)
+- Font Color, Font Size (8–50 px), Font Weight
+- Section Spacing (Top / Bottom · 0–100 px)
+- Link Type (Anchor / Button), Position (Left / Center / Right)
+- Button Style when Link Type is Button (Background, Border, Border Width 0–10 px, Corner Radius 0–50 px)
+
+For full style details, see the **Quiz Builder Recommendation Thank You Page** help article.
+
+---
+
+## 3. Fallback Result Page
+
+Configure the default result shown when a user’s score does not match any configured score range or custom score.
+
+### Fallback result settings
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Result name</strong></td>
+      <td>Name for the fallback result · Max 50 characters</td>
+    </tr>
+    <tr>
+      <td><strong>Recommendation mapping</strong></td>
+      <td>Map Products, Variants, Collections, or Tags (or a Redirect URL if using Shopify page)</td>
+    </tr>
+  </tbody>
+</table>
+
+### Design settings
+
+- **Make section full width**
+- **Page width** (1000 px – 1600 px)
+
+**Tip:** Always map at least one recommendation on the fallback result so unmatched scores still get a useful outcome.
+
+### Fallback result page sections
+
+Under **Fallback result**, build the page with the same section types as other result pages:
+
+<table>
+  <thead>
+    <tr>
+      <th>Section</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Products</strong></td>
+      <td>Shows recommended products for the fallback outcome</td>
+    </tr>
+    <tr>
+      <td><strong>Discount</strong></td>
+      <td>Shows a coupon code users can copy</td>
+    </tr>
+    <tr>
+      <td><strong>HTML</strong></td>
+      <td>Adds custom HTML to the result page</td>
+    </tr>
+    <tr>
+      <td><strong>Rich Text</strong></td>
+      <td>Adds Heading, Text, and Button blocks</td>
+    </tr>
+    <tr>
+      <td><strong>Hero Banner</strong></td>
+      <td>Full-width banner with image and content blocks (max 3 blocks)</td>
+    </tr>
+    <tr>
+      <td><strong>Image with Text</strong></td>
+      <td>Image beside text and button blocks (max 4 blocks)</td>
+    </tr>
+    <tr>
+      <td><strong>Video</strong></td>
+      <td>Shopify-hosted or embedded video</td>
+    </tr>
+  </tbody>
+</table>
+
+Use **+ Add section** to add more sections. Hover a section to **Hide/Show**, **Delete**, or **Drag** to reorder.
+
+For full section and block settings, see the **Quiz Builder Recommendation Thank You Page** help article. For Products layout and style, see the **Quiz Builder Recommendation Normal** help article.
+
+
+---
+
+## 4. Add Result and Result-Wise Settings
+
+Create and manage score-based results by defining score ranges (or custom scores) and assigning recommendations for each result.
+
+### Managing results
+
+In the left sidebar:
+
+- **Result list** — Shows all results (including **Fallback result**). Click a result to edit it.
+- **+ Add result** — Creates a new score result.
+- **Hover** over any result to delete that Particular result also you can duplicate that particular result page.
+
+
+### Result settings
+
+For the selected result:
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Result name</strong></td>
+      <td>Name for the result · Max 50 characters</td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+When **Result type** is **Range score**, define the range that triggers this result:
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Start score</strong></td>
+      <td>Minimum score for this result</td>
+    </tr>
+    <tr>
+      <td><strong>End score</strong></td>
+      <td>Maximum score for this result</td>
+    </tr>
+  </tbody>
+</table>
+
+**Important:** Cover every possible total score. Gaps between ranges can leave users without a matched result (they may fall back to **Fallback result**).
+
+### Custom score
+
+When **Result type** is **Custom score**:
+
+1. Enter the score value(s) for the result.
+2. Press Enter to add a score (you can add more than one value if needed).
+
+The result is shown when the user’s final score **exactly matches** a configured custom score.
+
+### Recommendation mapping
+
+Assign what users see when this result is matched (when using **Quizify result page**):
+
+<table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>What to map</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Product</strong></td>
+      <td>Select products</td>
+    </tr>
+    <tr>
+      <td><strong>Variants</strong></td>
+      <td>Select variants</td>
+    </tr>
+    <tr>
+      <td><strong>Collection</strong></td>
+      <td>Select collections</td>
+    </tr>
+    <tr>
+      <td><strong>Tag</strong></td>
+      <td>Enter product tags</td>
+    </tr>
+  </tbody>
+</table>
+
+If **Result options** is **Shopify page**, set a **Redirect URL** for the result instead of product mapping.
+
+### Design (per result)
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Make section full width</strong></td>
+      <td>Enable or disable full-width layout</td>
+    </tr>
+    <tr>
+      <td><strong>Page width</strong></td>
+      <td>Content width · 1000 px – 1600 px</td>
+    </tr>
+  </tbody>
+</table>
+
+### Result page sections (per result)
+
+Each added result can use the same page sections as Fallback:
+
+- Products
+- Discount
+- HTML
+- Rich Text
+- Hero Banner
+- Image with Text
+- Video
+
+Customize each result’s page independently so different score outcomes can show different messaging and layouts.
+
+---
+
+## Step-by-Step Guide
+
+### Set up a Range score quiz
+
+1. Select **Recommendation → Score**.
+2. Set **Result options**, **Type**, **Result type** (**Range score**), and **Score method**.
+3. Assign answer scores on each supported question.
+4. Customize **Result Action**.
+5. Configure **Fallback result** mapping and page sections.
+6. Click **+ Add result**, then set **Result name**, **Start score**, and **End score**.
+7. Map products (or variants / collections / tags) and edit that result’s sections.
+8. Preview paths for low, mid, and high scores, then **Save**.
+
+### Set up Custom score results
+
+1. Select **Score** and set **Result type** to **Custom score**.
+2. Assign answer scores.
+3. Customize **Result Action** and **Fallback result**.
+4. For each result, enter the exact score value(s) that should trigger it.
+5. Map recommendations and edit result page sections.
+6. Preview and **Save**.
+
+---

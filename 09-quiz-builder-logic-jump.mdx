@@ -1,0 +1,387 @@
+---
+Title: Quiz Builder Logic Jump <br/>
+Description: Learn how to use LogicJump in the Quiz Builder to show, skip, or hide questions based on user answers and personalize the quiz flow.
+---
+
+# Quiz Builder Logic Jump
+
+## Overview
+
+**LogicJump** lets you create conditional rules so your quiz can change based on a user’s answers.
+
+Use it to:
+
+- Skip questions that do not apply
+- Jump to a specific question
+- Hide one or more questions
+- End the quiz early
+- Personalize the path toward more accurate recommendations or results
+
+Open it from:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit / Create Quiz → LogicJump**
+
+---
+
+## Navigation
+
+Open LogicJump like this:
+
+1. Go to **Shopify Admin → Apps → Quizify**.
+2. Open a quiz from **Home** or **My Quizzes** (click **Edit** or create a new quiz).
+3. In the Quiz Builder, click **LogicJump** in the left icon menu.
+
+Path example:
+
+**Shopify Admin → Apps → Quizify → My Quizzes → Edit → LogicJump**
+
+---
+
+## Before You Start
+
+Before you build LogicJump rules:
+
+1. Add your quiz questions in the **Quiz** section.
+2. For **Single selection** and **Multiple selection**, add the answer options you want to use in rules.
+3. Decide which answers should skip, hide, jump, or end the quiz.
+4. Click **Save** after you create or edit rules.
+
+**Supported question types for rules**
+
+You can start a LogicJump rule from these question types:
+
+- Single selection
+- Multiple selection
+- Number
+- Range slider
+- Rating
+- Feedback
+- Date field
+
+These question types are **not** available as the starting question for a rule:
+
+- Name
+- Text field
+- Long text
+- Address
+- User Form
+- File upload
+- Content slide
+
+**Note:** LogicJump may depend on your Quizify plan. If the feature is locked, you may see an upgrade option.
+
+---
+
+## How to Use
+
+1. Open your quiz in the Quiz Builder.
+2. Click **LogicJump** in the left icon menu.
+3. In the right panel, open **Add rule**.
+4. Choose the **Question** that should trigger the rule.
+5. Choose an **Operator** (for example, **Has a value of** or **Greater than**).
+6. Choose the answer options, number, or date that completes the condition.
+7. Choose an **Action** (**Jump to**, **Hide Slides**, or **End Quiz**).
+8. If needed, choose the **Jump target** question(s).
+9. Click **Add rule**.
+10. Review the rule in the left panel and the flow preview in the center.
+11. Click **Save**.
+
+---
+
+## Page Overview
+
+When **LogicJump** is selected, you will see:
+
+- **Builder list (left)** — Shows an empty-state message when you have no rules yet, or lists your saved rules as **IF → operator → Then**.
+- **Center preview** — Shows the quiz flow. With no rules, it shows the default path (Intro Page → questions → Result Page). With rules, it shows a flow chart of your conditions.
+- **Add rule panel (right)** — Where you create or edit a rule.
+
+### Empty state
+
+If you have not added any rules yet, the left panel explains that you can show or skip questions based on user answers.
+
+You may also see a **See How It Works** button that opens a short video overview.
+
+---
+
+## Add a Rule
+
+Each rule follows this pattern:
+
+**IF** a question matches a condition, **Then** take an action.
+
+### Rule fields
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Question*</strong></td>
+      <td>The question that triggers the rule</td>
+    </tr>
+    <tr>
+      <td><strong>Operator*</strong></td>
+      <td>How the answer is compared (for example, equals, greater than, or between)</td>
+    </tr>
+    <tr>
+      <td><strong>Selected options*</strong></td>
+      <td>Shown for Single / Multiple selection. Choose one or more answers</td>
+    </tr>
+    <tr>
+      <td><strong>Number*</strong> / <strong>Start number*</strong> / <strong>End number*</strong></td>
+      <td>Shown for Number, Range slider, Rating, and Feedback. Enter whole numbers</td>
+    </tr>
+    <tr>
+      <td><strong>Select Date*</strong> / <strong>Start date*</strong> / <strong>End date*</strong></td>
+      <td>Shown for Date field questions</td>
+    </tr>
+    <tr>
+      <td><strong>Action*</strong></td>
+      <td>What happens when the condition matches</td>
+    </tr>
+    <tr>
+      <td><strong>Jump target*</strong></td>
+      <td>Which question(s) to jump to or hide. Not shown for <strong>End Quiz</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+Fields marked with * are required.
+
+### Operators by question type
+
+#### Single selection and Multiple selection
+
+<table>
+  <thead>
+    <tr>
+      <th>Operator</th>
+      <th>What it means</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Has a value of</strong></td>
+      <td>The selected answer matches the option(s) you choose</td>
+    </tr>
+    <tr>
+      <td><strong>Either one of</strong></td>
+      <td>The answer matches any one of the options you choose</td>
+    </tr>
+    <tr>
+      <td><strong>Default</strong></td>
+      <td>Fallback rule when other conditions for that question do not match</td>
+    </tr>
+    <tr>
+      <td><strong>Doesn't equal to</strong></td>
+      <td>The answer is not the option(s) you choose</td>
+    </tr>
+    <tr>
+      <td><strong>Doesn't contain</strong></td>
+      <td>For Multiple selection: none of the listed options are selected</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Number, Range slider, Rating, and Feedback
+
+<table>
+  <thead>
+    <tr>
+      <th>Operator</th>
+      <th>What it means</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Less than</strong></td>
+      <td>Answer is less than the number you enter</td>
+    </tr>
+    <tr>
+      <td><strong>Not less than</strong></td>
+      <td>Answer is greater than or equal to the number</td>
+    </tr>
+    <tr>
+      <td><strong>Greater than</strong></td>
+      <td>Answer is greater than the number</td>
+    </tr>
+    <tr>
+      <td><strong>Not greater than</strong></td>
+      <td>Answer is less than or equal to the number</td>
+    </tr>
+    <tr>
+      <td><strong>Between</strong></td>
+      <td>Answer is between a start and end number</td>
+    </tr>
+    <tr>
+      <td><strong>Not between</strong></td>
+      <td>Answer is outside the start and end number range</td>
+    </tr>
+    <tr>
+      <td><strong>Exact number</strong></td>
+      <td>Answer exactly matches the number</td>
+    </tr>
+    <tr>
+      <td><strong>Not exact number</strong></td>
+      <td>Answer does not match the number</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Date field
+
+<table>
+  <thead>
+    <tr>
+      <th>Operator</th>
+      <th>What it means</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Date before</strong></td>
+      <td>Selected date is before the date you choose</td>
+    </tr>
+    <tr>
+      <td><strong>Date after</strong></td>
+      <td>Selected date is after the date you choose</td>
+    </tr>
+    <tr>
+      <td><strong>Date between</strong></td>
+      <td>Selected date falls between a start and end date</td>
+    </tr>
+    <tr>
+      <td><strong>Date not between</strong></td>
+      <td>Selected date is outside the start and end date range</td>
+    </tr>
+  </tbody>
+</table>
+
+### Actions
+
+<table>
+  <thead>
+    <tr>
+      <th>Action</th>
+      <th>What it does</th>
+      <th>Jump target</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Jump to</strong></td>
+      <td>Sends the user to a specific later question</td>
+      <td>Choose one target question</td>
+    </tr>
+    <tr>
+      <td><strong>Hide Slides</strong></td>
+      <td>Hides one or more questions from the quiz path</td>
+      <td>Choose one or more questions to hide</td>
+    </tr>
+    <tr>
+      <td><strong>End Quiz</strong></td>
+      <td>Ends the quiz early and moves the user toward the result</td>
+      <td>No jump target needed</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## Edit or Delete a Rule
+
+Saved rules appear in the left panel in this format:
+
+- **IF** — the question
+- **Operator** — the condition and matching value
+- **Then** — the action and target
+
+### Edit a rule
+
+1. Open **LogicJump**.
+2. Find the rule in the left panel.
+3. Click **Edit rule**.
+4. Update the fields in the right panel.
+5. Click **Update rule**.
+6. Click **Save**.
+
+While editing, you can click **Cancel** to leave the rule unchanged.
+
+### Delete a rule
+
+1. Open **LogicJump**.
+2. Find the rule in the left panel.
+3. Click **Delete Rule**.
+4. In the **Delete Rule** dialog, confirm by clicking **Delete**, or click **Cancel**.
+5. Click **Save**.
+
+---
+
+## Example
+
+**Goal:** If a user chooses “Skincare”, skip a clothing question and continue with skincare questions.
+
+1. Add a **Single selection** question such as: **What are you shopping for?**
+2. Add answers such as **Skincare** and **Clothing**.
+3. Open **LogicJump**.
+4. Create a rule:
+   - **Question:** What are you shopping for?
+   - **Operator:** Has a value of
+   - **Selected options:** Skincare
+   - **Action:** Hide Slides
+   - **Jump target:** the clothing question(s)
+5. Click **Add rule**, then **Save**.
+
+On the live quiz, users who choose **Skincare** will not see the hidden clothing question(s).
+
+---
+
+## Flow Preview
+
+The center preview helps you understand the quiz path:
+
+- **No rules yet** — Shows the default linear flow (Intro Page, questions in order, Result Page).
+- **With rules** — Shows a visual flow chart of how answers can branch.
+
+Use the preview to check that your jumps and hidden questions make sense before publishing.
+
+---
+
+## Step-by-Step Guide
+
+### Create your first LogicJump rule
+
+1. Build your questions in the **Quiz** section and save.
+2. Open **LogicJump**.
+3. In **Add rule**, select a supported question.
+4. Choose an operator and complete the condition.
+5. Choose **Jump to**, **Hide Slides**, or **End Quiz**.
+6. Select jump targets if needed.
+7. Click **Add rule**.
+8. Review the left rule list and center flow preview.
+9. Click **Save**.
+10. Use **Preview** to test the live path with different answers.
+
+### Test before publishing
+
+1. Click **Preview** in the Quiz Builder.
+2. Answer the trigger question in different ways.
+3. Confirm that the quiz jumps, hides, or ends as expected.
+4. Close preview, fix any rules if needed, then **Save**.
+
+---
+
+## Notes
+
+- Always click **Save** after adding, editing, or deleting rules.
+- LogicJump works best after your questions and answer options are already set up.
+- Only supported question types can start a rule.
+- If you change a question to a different kind of type (for example, from Single selection to Text field), related LogicJump rules may be removed so the quiz stays consistent.
+- Incomplete rules cannot be saved. Fill in required answers, numbers, or dates first.
+- LogicJump availability may depend on your Quizify plan.
+- App Embed must be **ON** for quizzes to work on your storefront.
